@@ -125,15 +125,6 @@ Solved 250+ problems across **LeetCode and GeeksforGeeks**.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soundar3446&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soundar3446&layout=compact&theme=github_dark&hide_border=true" height="165"/>
-</p>
-
----
-
 ## 🔥 Contribution Streak
 
 <p align="center">
